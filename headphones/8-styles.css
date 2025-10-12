@@ -526,19 +526,20 @@ footer {
 }
 
 /* Show hamburger on mobile */
+
 @media (max-width: 768px) {
   .hamburger {
     display: block;
   }
 
-  
-nav-links {
+  .nav-links {
     display: none;
     flex-direction: column;
-    background: #071629;
+    /* background: #071629; */
     position: absolute;
-    top: 60px;      /* just below the header */
-    left: 20px;     /* align with hamburger */
+    top: 60px;           /* just below the header */
+    left: 50%;           /* center horizontally */
+    transform: translateX(-50%);
     width: 200px;
     padding: 20px;
     border-radius: 8px;
